@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" role="img" aria-labelledby="t d">
+<title id="t">A factor tree for 20261217</title>
+<desc id="d">The number 20261217 branches into 3 and 6753739. Both are prime, so both are circled in red pencil.</desc>
+<style>
+text{font-family:Georgia,'Times New Roman',serif;fill:#e6edf3}
+.note{font-style:italic;font-size:21px;fill:#9198a1}
+.b{stroke:#e6edf3;stroke-width:2.5;fill:none;stroke-linecap:round}
+.p{stroke:#ff7b6b;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.red{fill:#ff7b6b;font-style:italic;font-size:24px}
+@media (prefers-reduced-motion:no-preference){
+.b{stroke-dasharray:420;animation:draw .7s ease-out both}
+.b2{animation-delay:.25s}
+.p{stroke-dasharray:1100;animation:pencil 1s ease-in-out both}
+.p1{animation-delay:1s}.p2{animation-delay:1.7s}
+.red{animation:show .4s 2.7s both}
+}
+@keyframes draw{from{stroke-dashoffset:420}to{stroke-dashoffset:0}}
+@keyframes pencil{from{stroke-dashoffset:1100}to{stroke-dashoffset:0}}
+@keyframes show{from{opacity:0}to{opacity:1}}
+</style>
+<text x="430" y="96" font-size="92" text-anchor="middle" letter-spacing="2">20261217</text>
+<text class="note" x="668" y="86">my first commit</text>
+<path class="b" d="M392 128 L272 222"/>
+<path class="b b2" d="M468 128 L598 214"/>
+<text x="240" y="308" font-size="80" text-anchor="middle">3</text>
+<text x="664" y="308" font-size="80" text-anchor="middle" letter-spacing="2">6753739</text>
+<path class="p p1" d="M262 236 C214 226 180 254 182 290 C184 330 220 348 254 341 C292 333 306 300 296 268 C288 244 258 230 226 238"/>
+<path class="p p2" d="M700 226 C590 214 478 236 474 286 C470 340 590 354 690 348 C796 341 866 318 858 276 C850 236 752 218 644 230"/>
+<text class="red" x="240" y="384" text-anchor="middle">prime</text>
+<text class="red" x="664" y="388" text-anchor="middle">also prime. nothing left over.</text>
+</svg>
